@@ -1,0 +1,16 @@
+india = ["mumbai", "banglore", "chennai", "delhi"]
+pakistan = ["lahore", "karachi", "islamabad"]
+bangladesh = ["dhaka", "khulna", "rangpur"]
+city1 = input("Enter the city1 name:")
+city2 = input("Enter the city2 name:")
+if city1 in india:
+    if city2 in india:
+        print(f"{city1} and {city2} is in india")
+if city1 in bangladesh:
+    if city2 in bangladesh:
+        print(f"{city1} and {city2} is in bangladesh")
+if city1 in pakistan:
+    if city2 in pakistan:
+        print(f"{city1} and {city2} is in pakistan")
+else:
+    print(f"I won't be able to tell you which country {city1} and {city2} is sorry!")
